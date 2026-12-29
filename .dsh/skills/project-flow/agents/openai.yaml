@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目开发与验收"
+  short_description: "将确认的需求拆成可独立验证的开发任务，记录测试、真实入口证据和交付版本。"
+  default_prompt: "使用 $project-flow 根据当前需求完成一个可验收的业务流程。"
